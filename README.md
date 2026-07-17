@@ -12,7 +12,7 @@ Stdlib-only Python. Zero dependencies. Runs in well under a second on a 200-note
 
 ## Why this exists
 
-The original 3-layer memory stack ([article](https://x.com/nyk_builderz/status/2030904887186514336)) was: session memory (CLAUDE.md + auto-memory), knowledge graph (Obsidian + MCP), ingestion pipeline (brain-ingest).
+The original 3-layer memory stack ([article](https://x.com/nykdotdev/status/2030904887186514336)) was: session memory (CLAUDE.md + auto-memory), knowledge graph (Obsidian + MCP), ingestion pipeline (brain-ingest).
 
 After 60 days in production, Layer 2 drifted. The ingestion pipeline fed the graph faster than it could be curated, and retrieval precision decayed. The fix wasn't a smarter model — it was a 4th layer that maintains the graph automatically.
 
@@ -72,6 +72,10 @@ Layer 1: Session Memory   CLAUDE.md + auto-memory
 ```
 
 Layer 4 changes the failure mode of Layer 3. Ingestion stops being net-negative around the 100-note mark.
+
+## Support
+
+Maintained by [Nyk](https://nyk.dev). If Obsidian Curator helps your work, [sponsor its continued maintenance](https://github.com/sponsors/0xNyk) or follow [@nykdotdev](https://x.com/nykdotdev).
 
 ## License
 
